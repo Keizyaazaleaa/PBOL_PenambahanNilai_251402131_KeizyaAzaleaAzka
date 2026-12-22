@@ -7,7 +7,7 @@ import java.text.NumberFormat;
 // Locale digunakan agar format angka mengikuti penulisan Indonesia
 import java.util.Locale;
 
-public class Soal1 {
+public class Soal1KAA {
 
     // Method main dijalankan pertama kali saat program dimulai
     public static void main(String[] args) {

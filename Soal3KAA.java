@@ -5,7 +5,7 @@ import java.text.NumberFormat;
 import java.util.Locale;
 
 // Class Soal3 berisi program untuk menghitung biaya parkir kampus
-public class Soal3 {
+public class Soal3KAA {
 
     // Method hitungBiaya digunakan untuk menghitung biaya parkir setiap motor
     // Parameter jam berisi lama kendaraan parkir

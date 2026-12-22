@@ -1,7 +1,7 @@
  // Locale digunakan agar angka rata-rata menggunakan titik desimal
 import java.util.Locale;
 
-public class Soal2 {
+public class Soal2KAA {
 
     // Method main dijalankan pertama kali saat program dimulai
     public static void main(String[] args) {
